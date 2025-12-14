@@ -1,0 +1,8 @@
+name: torch-cpu
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - cpuonly

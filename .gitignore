@@ -1,0 +1,4 @@
+test_image/
+.idea/
+__pycache__/
+data/
